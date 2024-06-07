@@ -31,4 +31,4 @@ Welcome to the Royalty-media wiki!
        Gabriel De Jesus &copy; 03/06/2024
       </p>
     </footer>
-</html>## 
+</html>
